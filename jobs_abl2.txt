@@ -1,0 +1,22 @@
+--dataset ciciot2023 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-gate --tag ablation
+--dataset ciciot2023 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-alpha --tag ablation
+--dataset ciciot2023 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-gate --no-alpha --tag ablation
+--dataset ddos2019 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-gate --tag ablation
+--dataset ddos2019 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-alpha --tag ablation
+--dataset ddos2019 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-gate --no-alpha --tag ablation
+--dataset unswnb15 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-gate --tag ablation
+--dataset unswnb15 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-alpha --tag ablation
+--dataset unswnb15 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --no-gate --no-alpha --tag ablation
+--dataset ciciot2023 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-gate --tag ablation
+--dataset ciciot2023 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-alpha --tag ablation
+--dataset ciciot2023 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-gate --no-alpha --tag ablation
+--dataset ddos2019 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-gate --tag ablation
+--dataset ddos2019 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-alpha --tag ablation
+--dataset ddos2019 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-gate --no-alpha --tag ablation
+--dataset unswnb15 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-gate --tag ablation
+--dataset unswnb15 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-alpha --tag ablation
+--dataset unswnb15 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --no-gate --no-alpha --tag ablation
+--dataset ddos2019 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --tag ablation
+--dataset ddos2019 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 1 --use-host 0 --tag ablation
+--dataset ddos2019 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --tag ablation
+--dataset ddos2019 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 1 --use-host 0 --tag ablation

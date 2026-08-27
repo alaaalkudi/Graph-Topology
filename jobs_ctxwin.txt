@@ -1,0 +1,9 @@
+--dataset ddos2019 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 1024 --endpoint ip --tag ctxwin
+--dataset ddos2019 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 1024 --endpoint ip --tag ctxwin
+--dataset ddos2019 --model adaptive --seed 2 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 1024 --endpoint ip --tag ctxwin
+--dataset ddos2019 --model deepsets --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 2048 --endpoint ip --tag ctxwin
+--dataset ddos2019 --model deepsets --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 2048 --endpoint ip --tag ctxwin
+--dataset ddos2019 --model deepsets --seed 2 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 2048 --endpoint ip --tag ctxwin
+--dataset ddos2019 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 2048 --endpoint ip --tag ctxwin
+--dataset ddos2019 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 2048 --endpoint ip --tag ctxwin
+--dataset ddos2019 --model adaptive --seed 2 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 2048 --endpoint ip --tag ctxwin

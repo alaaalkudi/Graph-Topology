@@ -1,0 +1,13 @@
+--dataset metaverse --model deepsets --seed 0 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model settrans --seed 0 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model deepsets --seed 1 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model settrans --seed 1 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model deepsets --seed 2 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model settrans --seed 2 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model deepsets --seed 3 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model settrans --seed 3 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model deepsets --seed 4 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset metaverse --model settrans --seed 4 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset ciciot2023 --model settrans --seed 0 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset ciciot2023 --model settrans --seed 1 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset ciciot2023 --model settrans --seed 2 --hidden 128 --epochs 60 --patience 10 --tag context

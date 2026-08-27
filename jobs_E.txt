@@ -1,0 +1,11 @@
+--dataset ddos2019 --model adaptive --seed 2 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model adaptive --alpha-mode nbr --seed 2 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model adaptive --seed 3 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model adaptive --alpha-mode nbr --seed 3 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model adaptive --seed 4 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model adaptive --alpha-mode nbr --seed 4 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model gat --seed 0 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model gat --seed 1 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model gat --seed 2 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model gat --seed 3 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens
+--dataset ddos2019 --model gat --seed 4 --hidden 128 --epochs 60 --patience 10 --window 512 --tag sens

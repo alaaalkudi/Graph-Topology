@@ -1,0 +1,84 @@
+--dataset ciciot2023 --model rf --seed 3 --tag main
+--dataset ciciot2023 --model histgb --seed 3 --tag main
+--dataset ciciot2023 --model mlp --seed 3 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model adaptive --seed 3 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model rf --seed 3 --tag main
+--dataset unswnb15 --model histgb --seed 3 --tag main
+--dataset unswnb15 --model mlp --seed 3 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model adaptive --seed 3 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model rf --seed 3 --tag main
+--dataset ddos2019 --model histgb --seed 3 --tag main
+--dataset ddos2019 --model mlp --seed 3 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model adaptive --seed 3 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model rf --seed 4 --tag main
+--dataset ciciot2023 --model histgb --seed 4 --tag main
+--dataset ciciot2023 --model mlp --seed 4 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model adaptive --seed 4 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model rf --seed 4 --tag main
+--dataset unswnb15 --model histgb --seed 4 --tag main
+--dataset unswnb15 --model mlp --seed 4 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model adaptive --seed 4 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model rf --seed 4 --tag main
+--dataset ddos2019 --model histgb --seed 4 --tag main
+--dataset ddos2019 --model mlp --seed 4 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model adaptive --seed 4 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model rf --seed 5 --tag main
+--dataset ciciot2023 --model histgb --seed 5 --tag main
+--dataset ciciot2023 --model mlp --seed 5 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model adaptive --seed 5 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model rf --seed 5 --tag main
+--dataset unswnb15 --model histgb --seed 5 --tag main
+--dataset unswnb15 --model mlp --seed 5 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model adaptive --seed 5 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model rf --seed 5 --tag main
+--dataset ddos2019 --model histgb --seed 5 --tag main
+--dataset ddos2019 --model mlp --seed 5 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model adaptive --seed 5 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model rf --seed 6 --tag main
+--dataset ciciot2023 --model histgb --seed 6 --tag main
+--dataset ciciot2023 --model mlp --seed 6 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model adaptive --seed 6 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model rf --seed 6 --tag main
+--dataset unswnb15 --model histgb --seed 6 --tag main
+--dataset unswnb15 --model mlp --seed 6 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model adaptive --seed 6 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model rf --seed 6 --tag main
+--dataset ddos2019 --model histgb --seed 6 --tag main
+--dataset ddos2019 --model mlp --seed 6 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model adaptive --seed 6 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model rf --seed 7 --tag main
+--dataset ciciot2023 --model histgb --seed 7 --tag main
+--dataset ciciot2023 --model mlp --seed 7 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model adaptive --seed 7 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model rf --seed 7 --tag main
+--dataset unswnb15 --model histgb --seed 7 --tag main
+--dataset unswnb15 --model mlp --seed 7 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model adaptive --seed 7 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model rf --seed 7 --tag main
+--dataset ddos2019 --model histgb --seed 7 --tag main
+--dataset ddos2019 --model mlp --seed 7 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model adaptive --seed 7 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model rf --seed 8 --tag main
+--dataset ciciot2023 --model histgb --seed 8 --tag main
+--dataset ciciot2023 --model mlp --seed 8 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model adaptive --seed 8 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model rf --seed 8 --tag main
+--dataset unswnb15 --model histgb --seed 8 --tag main
+--dataset unswnb15 --model mlp --seed 8 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model adaptive --seed 8 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model rf --seed 8 --tag main
+--dataset ddos2019 --model histgb --seed 8 --tag main
+--dataset ddos2019 --model mlp --seed 8 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model adaptive --seed 8 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model rf --seed 9 --tag main
+--dataset ciciot2023 --model histgb --seed 9 --tag main
+--dataset ciciot2023 --model mlp --seed 9 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ciciot2023 --model adaptive --seed 9 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model rf --seed 9 --tag main
+--dataset unswnb15 --model histgb --seed 9 --tag main
+--dataset unswnb15 --model mlp --seed 9 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset unswnb15 --model adaptive --seed 9 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model rf --seed 9 --tag main
+--dataset ddos2019 --model histgb --seed 9 --tag main
+--dataset ddos2019 --model mlp --seed 9 --hidden 128 --epochs 60 --patience 10 --tag main
+--dataset ddos2019 --model adaptive --seed 9 --hidden 128 --epochs 60 --patience 10 --tag main

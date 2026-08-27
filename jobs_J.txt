@@ -1,0 +1,26 @@
+--dataset ddos2019 --model deepsets --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model settrans --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model deepsets --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model settrans --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model deepsets --seed 2 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model settrans --seed 2 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model deepsets --seed 3 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model settrans --seed 3 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model deepsets --seed 4 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model settrans --seed 4 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model adaptive --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model mlp --seed 0 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 0 --window 512 --tag context
+--dataset ddos2019 --model adaptive --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model mlp --seed 1 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 0 --window 512 --tag context
+--dataset ddos2019 --model adaptive --seed 2 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model mlp --seed 2 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 0 --window 512 --tag context
+--dataset ddos2019 --model adaptive --seed 3 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model mlp --seed 3 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 0 --window 512 --tag context
+--dataset ddos2019 --model adaptive --seed 4 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 1 --window 512 --endpoint ip --tag context
+--dataset ddos2019 --model mlp --seed 4 --hidden 128 --epochs 60 --patience 10 --use-knn 0 --use-host 0 --window 512 --tag context
+--dataset ciciot2023 --model deepsets --seed 0 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset ciciot2023 --model settrans --seed 0 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset ciciot2023 --model deepsets --seed 1 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset ciciot2023 --model settrans --seed 1 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset ciciot2023 --model deepsets --seed 2 --hidden 128 --epochs 60 --patience 10 --tag context
+--dataset ciciot2023 --model settrans --seed 2 --hidden 128 --epochs 60 --patience 10 --tag context

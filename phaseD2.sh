@@ -1,0 +1,12 @@
+#!/bin/bash
+cd /home/claude/work
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+for d in ciciot2023 ddos2019 unswnb15; do python3 exp_tuned.py $d best >> logs/tuned.log 2>&1; done
+echo "TUNED DONE $(date)" >> logs/queue.log
+python3 exp_cost_e2e.py >> logs/cost.log 2>&1
+echo "COST DONE $(date)" >> logs/queue.log
+for s in 0 1 2; do for W in 1024 4096; do
+  python3 drift_escalation.py --exp drift --seed $s --model adaptive --use-knn 0 --use-host 1 --window $W >> logs/driftW.log 2>&1
+done; done
+echo "DRIFTW DONE $(date)" >> logs/queue.log
+echo "PHASE D DONE $(date)" >> logs/queue.log
